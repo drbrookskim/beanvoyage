@@ -187,6 +187,27 @@
   [data-av="10"]{--av-l:#bfa0ff;--av-a:#5a3cff;--av-b:#1a1ab0;--av-p:#e0d2ff;--p1:103.6% 37.1%;--p2:65.4% 107.4%;--p3:-8.8% 59.9%}
   [data-av="11"]{--av-l:#f6ff86;--av-a:#8ae83a;--av-b:#1fb86a;--av-p:#fbffc8;--p1:-2.9% 34.4%;--p2:65.4% -7.4%;--p3:105.9% 70.8%}
   [data-av="12"]{--av-l:#ffa3cd;--av-a:#e03cff;--av-b:#6a2cff;--av-p:#ffd2ea;--p1:88.0% 90.0%;--p2:8.0% 92.0%;--p3:12.0% 4.0%}
+  [data-flag]{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .45 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),var(--flag-bg)!important;background-blend-mode:overlay,normal!important;box-shadow:inset 0 0 0 1px rgba(18,17,16,.08);}
+  html.dark [data-flag]{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);}
+  /* 아프리카 · 중동 */
+  [data-flag="yirgacheffe"]{--flag-bg:radial-gradient(42% 58% at 50% 50%, rgba(15,71,175,.82) 0%, transparent 72%), linear-gradient(180deg, #078930 0%, #078930 30%, #FCDD09 42%, #FCDD09 58%, #DA121A 70%, #DA121A 100%);}
+  [data-flag="nyeri"]{--flag-bg:radial-gradient(50% 60% at 88% 18%, rgba(255,255,255,.22) 0%, transparent 68%), linear-gradient(180deg, #161616 0%, #161616 27%, #F7F7F5 31%, #BB0000 36%, #BB0000 64%, #F7F7F5 69%, #006600 73%, #006600 100%);}
+  [data-flag="rwanda"]{--flag-bg:radial-gradient(36% 52% at 82% 28%, rgba(250,210,1,.95) 0%, transparent 65%), linear-gradient(180deg, #00A1DE 0%, #00A1DE 46%, #FAD201 56%, #FAD201 72%, #20603D 82%, #20603D 100%);}
+  [data-flag="yemen"]{--flag-bg:linear-gradient(180deg, #CE1126 0%, #CE1126 32%, #F7F7F5 40%, #F7F7F5 60%, #181818 68%, #181818 100%);}
+  /* 중미 · 카리브 */
+  [data-flag="antigua"]{--flag-bg:radial-gradient(42% 62% at 50% 50%, rgba(197,179,88,.48) 0%, transparent 68%), linear-gradient(90deg, #4997D0 0%, #4997D0 31%, #F7F7F5 40%, #F7F7F5 60%, #4997D0 69%, #4997D0 100%);}
+  [data-flag="tarrazu"]{--flag-bg:linear-gradient(180deg, #002B7F 0%, #002B7F 18%, #F7F7F5 24%, #F7F7F5 33%, #CE1126 39%, #CE1126 61%, #F7F7F5 67%, #F7F7F5 76%, #002B7F 82%, #002B7F 100%);}
+  [data-flag="panama"]{--flag-bg:radial-gradient(55% 65% at 24% 28%, rgba(0,82,147,.90) 0%, transparent 72%), radial-gradient(65% 75% at 76% 74%, rgba(210,16,52,.92) 0%, transparent 74%), linear-gradient(135deg, #F7F7F5 0%, #F7F7F5 46%, #D21034 54%, #005293 100%);}
+  [data-flag="jamaica"]{--flag-bg:linear-gradient(135deg, #009B3A 0%, #009B3A 28%, #FED100 38%, #161616 48%, #161616 54%, #FED100 64%, #009B3A 74%, #009B3A 100%);}
+  [data-flag="honduras"]{--flag-bg:radial-gradient(46% 52% at 50% 50%, rgba(0,188,228,.36) 0%, transparent 68%), linear-gradient(180deg, #00BCE4 0%, #00BCE4 31%, #F7F7F5 40%, #F7F7F5 60%, #00BCE4 69%, #00BCE4 100%);}
+  /* 남미 */
+  [data-flag="cerrado"]{--flag-bg:radial-gradient(40% 56% at 50% 50%, #002776 0%, #002776 42%, transparent 56%), radial-gradient(68% 78% at 50% 50%, #FFDF00 0%, #FFDF00 54%, transparent 72%), #009C3B;}
+  [data-flag="huila"]{--flag-bg:linear-gradient(180deg, #FCD116 0%, #FCD116 46%, #003893 56%, #003893 73%, #CE1126 83%, #CE1126 100%);}
+  [data-flag="peru"]{--flag-bg:linear-gradient(90deg, #D91023 0%, #D91023 31%, #F7F7F5 40%, #F7F7F5 60%, #D91023 69%, #D91023 100%);}
+  /* 아시아 */
+  [data-flag="mandheling"]{--flag-bg:linear-gradient(180deg, #CE1126 0%, #CE1126 46%, #F7F7F5 56%, #F7F7F5 100%);}
+  [data-flag="india"]{--flag-bg:radial-gradient(36% 48% at 50% 50%, rgba(0,0,128,.72) 0%, transparent 66%), linear-gradient(180deg, #FF9933 0%, #FF9933 31%, #F7F7F5 40%, #F7F7F5 60%, #138808 69%, #138808 100%);}
+  [data-flag="vietnam"]{--flag-bg:radial-gradient(46% 62% at 50% 50%, #FFCD00 0%, rgba(255,205,0,.62) 38%, transparent 68%), #DA251D;}
 
   /* Frames (Miro frame + Subframe card + big tile) */
   .frames { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 72px 80px; padding-left: 56px; }
@@ -1760,7 +1781,7 @@
       return `
         <div class="blend-card-slot ${isDropped ? 'just-dropped' : ''}" data-slot-oid="${item.id}">
           <div class="blend-square-card">
-            <div class="fan-art" data-av="${av}" data-alt="${o.alt}">
+            <div class="fan-art" data-flag="${item.id}" data-alt="${o.alt}">
               <span class="fan-pct" style="display:inline-block;">${item.pct}% · ${grams[idx]}g</span>
               ${st.blend.length > 1 ? `<button type="button" class="blend-card-rem blend-chip-btn" data-act="rem" data-oid="${item.id}" title="제거">×</button>` : ''}
             </div>
@@ -1896,7 +1917,7 @@
         const num = String(idx + 1).padStart(2, '0');
         return `
           <button type="button" class="fan-card" draggable="true" data-kind="custom" data-oid="${o.id}" data-i="${idx}" title="${o.origin} (${o.alt} · ${o.proc}) — 클릭 또는 스튜디오로 드래그">
-            <div class="fan-art" data-av="${item.av}" data-alt="${o.alt}"><span class="fan-pct"></span></div>
+            <div class="fan-art" data-flag="${o.id}" data-alt="${o.alt}"><span class="fan-pct"></span></div>
             <div class="fan-n"><span>${num}</span><span>${o.proc.split(' ')[0]}</span></div>
             <div class="fan-t">${o.origin}</div>
             <div class="fan-sub">${o.mood}</div>
@@ -1928,7 +1949,7 @@
               const num = String(idx + 1).padStart(2, '0');
               return `
                 <button type="button" class="fan-card" data-kind="single" data-oid="${o.id}" data-i="${idx}" title="${o.origin} (${o.alt} · ${o.proc})">
-                  <div class="fan-art" data-av="${av}" data-alt="${o.alt}"><span class="fan-pct"></span></div>
+                  <div class="fan-art" data-flag="${o.id}" data-alt="${o.alt}"><span class="fan-pct"></span></div>
                   <div class="fan-n"><span>${num}</span><span>${o.proc.split(' ')[0]}</span></div>
                   <div class="fan-t">${o.origin}</div>
                   <div class="fan-sub">${o.mood}</div>
