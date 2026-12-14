@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-07T02:18:00.079Z",
+  "updatedAt": "2026-12-14T09:23:28.660Z",
   "week": {
-    "period": "2026년 12월 2주차",
-    "topRegionId": "huehuetenango",
-    "countryName": "과테말라",
-    "regionName": "우에우에테낭고",
-    "icon": "🍎",
+    "period": "2026년 12월 3주차",
+    "topRegionId": "gayo",
+    "countryName": "인도네시아",
+    "regionName": "가요",
+    "icon": "🪵",
     "metric": "",
     "badge": "주간 추천",
-    "terroir": "1,700m ASL · 워시드(Washed) · 쿠추마타네스 산맥",
-    "cupNotes": "붉은 사과, 캐러멜, 은은한 꽃향기, 탄탄한 밸런스",
-    "tagline": "우에우에테낭고 대표 컵노트 및 풍미 프로필",
-    "ctsScore": 89.2,
+    "terroir": "1,700m ASL · 웻헐링 / 워시드 · 술라웨시/아체 산악 고원",
+    "cupNotes": "스파이시 허브, 오크통 풍미, 진한 카카오 바디",
+    "tagline": "가요 대표 컵노트 및 풍미 프로필",
+    "ctsScore": 90,
     "shoppingRank": 1,
     "mentionCount": 1420
   },
   "month": {
     "period": "2026년 12월 누적",
-    "topRegionId": "kirinyaga",
-    "countryName": "케냐",
-    "regionName": "키리냐가",
-    "icon": "🍇",
+    "topRegionId": "yirgacheffe",
+    "countryName": "에티오피아",
+    "regionName": "예가체프",
+    "icon": "🌸",
     "metric": "",
     "badge": "월간 추천",
-    "terroir": "1,750m ASL · 워시드(Washed) · 케냐산 고지대 충적토",
-    "cupNotes": "청포도, 블랙베리, 복합적인 산미, 클린 피니시",
-    "tagline": "키리냐가 대표 컵노트 및 풍미 프로필",
-    "ctsScore": 89.6,
+    "terroir": "1,950m ASL · 워시드(Washed) · 고원 화산재 토양",
+    "cupNotes": "자스민 꽃향기, 백도 복숭아, 화사한 감귤 산미",
+    "tagline": "예가체프 대표 컵노트 및 풍미 프로필",
+    "ctsScore": 89.1,
     "shoppingRank": 1,
     "mentionCount": 4280
   },
   "rankings": [
     {
       "rank": 1,
-      "regionId": "huehuetenango",
-      "name": "과테말라 우에우에테낭고",
+      "regionId": "gayo",
+      "name": "인도네시아 가요",
       "change": "▲ 1",
-      "score": 89.2
+      "score": 90
     },
     {
       "rank": 2,
-      "regionId": "nyeri",
-      "name": "케냐 니에리",
+      "regionId": "sidamo",
+      "name": "에티오피아 시다모",
       "change": "−",
-      "score": 88.1
+      "score": 89.1
     },
     {
       "rank": 3,
-      "regionId": "kirinyaga",
-      "name": "케냐 키리냐가",
-      "change": "▲ 2",
-      "score": 86.8
-    },
-    {
-      "rank": 4,
-      "regionId": "gayo",
-      "name": "인도네시아 가요",
-      "change": "▲ 2",
-      "score": 86.3
-    },
-    {
-      "rank": 5,
       "regionId": "cerrado",
       "name": "브라질 세라도",
       "change": "▲ 2",
-      "score": 85.5
+      "score": 88.9
+    },
+    {
+      "rank": 4,
+      "regionId": "antigua",
+      "name": "과테말라 안티구아",
+      "change": "▲ 2",
+      "score": 88.5
+    },
+    {
+      "rank": 5,
+      "regionId": "nyeri",
+      "name": "케냐 니에리",
+      "change": "▲ 2",
+      "score": 86.9
     }
   ]
 }
