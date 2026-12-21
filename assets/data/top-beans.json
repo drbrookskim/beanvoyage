@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-14T09:23:28.660Z",
+  "updatedAt": "2026-12-21T00:13:40.088Z",
   "week": {
-    "period": "2026년 12월 3주차",
-    "topRegionId": "gayo",
+    "period": "2026년 12월 4주차",
+    "topRegionId": "mandheling",
     "countryName": "인도네시아",
-    "regionName": "가요",
-    "icon": "🪵",
+    "regionName": "만델링",
+    "icon": "🌿",
     "metric": "",
     "badge": "주간 추천",
-    "terroir": "1,700m ASL · 웻헐링 / 워시드 · 술라웨시/아체 산악 고원",
-    "cupNotes": "스파이시 허브, 오크통 풍미, 진한 카카오 바디",
-    "tagline": "가요 대표 컵노트 및 풍미 프로필",
-    "ctsScore": 90,
+    "terroir": "1,450m ASL · 웻헐링(Giling Basah) · 토바 호수 화산암",
+    "cupNotes": "다크초콜릿, 허브 흙내음, 중후한 풀바디",
+    "tagline": "만델링 대표 컵노트 및 풍미 프로필",
+    "ctsScore": 89.5,
     "shoppingRank": 1,
     "mentionCount": 1420
   },
   "month": {
     "period": "2026년 12월 누적",
-    "topRegionId": "yirgacheffe",
-    "countryName": "에티오피아",
-    "regionName": "예가체프",
-    "icon": "🌸",
+    "topRegionId": "cerrado",
+    "countryName": "브라질",
+    "regionName": "세라도",
+    "icon": "🥜",
     "metric": "",
     "badge": "월간 추천",
-    "terroir": "1,950m ASL · 워시드(Washed) · 고원 화산재 토양",
-    "cupNotes": "자스민 꽃향기, 백도 복숭아, 화사한 감귤 산미",
-    "tagline": "예가체프 대표 컵노트 및 풍미 프로필",
-    "ctsScore": 89.1,
+    "terroir": "1,100m ASL · 내추럴(Natural) · 평원 사바나 테루아",
+    "cupNotes": "구운 아몬드, 브라운슈가, 마일드 너티 밸런스",
+    "tagline": "세라도 대표 컵노트 및 풍미 프로필",
+    "ctsScore": 89.5,
     "shoppingRank": 1,
     "mentionCount": 4280
   },
   "rankings": [
     {
       "rank": 1,
-      "regionId": "gayo",
-      "name": "인도네시아 가요",
+      "regionId": "mandheling",
+      "name": "인도네시아 만델링",
       "change": "▲ 1",
-      "score": 90
+      "score": 89.5
     },
     {
       "rank": 2,
-      "regionId": "sidamo",
-      "name": "에티오피아 시다모",
+      "regionId": "narino",
+      "name": "콜롬비아 나리뇨",
       "change": "−",
-      "score": 89.1
+      "score": 88.3
     },
     {
       "rank": 3,
-      "regionId": "cerrado",
-      "name": "브라질 세라도",
+      "regionId": "westvalley",
+      "name": "코스타리카 웨스트밸리",
       "change": "▲ 2",
-      "score": 88.9
+      "score": 86.8
     },
     {
       "rank": 4,
-      "regionId": "antigua",
-      "name": "과테말라 안티구아",
+      "regionId": "cerrado",
+      "name": "브라질 세라도",
       "change": "▲ 2",
-      "score": 88.5
+      "score": 86.7
     },
     {
       "rank": 5,
-      "regionId": "nyeri",
-      "name": "케냐 니에리",
+      "regionId": "tarrazu",
+      "name": "코스타리카 타라주",
       "change": "▲ 2",
-      "score": 86.9
+      "score": 84.8
     }
   ]
 }
